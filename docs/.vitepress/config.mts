@@ -65,6 +65,7 @@ export default defineConfig({
         text: '服务器',
         items: [
           { text: '服务器一览', link: '/server/' },
+          { text: '服务器列表', link: '/server/list' },
           { text: '加入服务器', link: '/server/joining' }
         ]
       },
