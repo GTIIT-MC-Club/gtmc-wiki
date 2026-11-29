@@ -216,14 +216,32 @@
   color: var(--gtmc-muted);
 }
 
-/* 认证服务器拖拽按钮（docs/server/joining.md） */
+/* 认证服务器拖拽按钮（docs/server/joining.md）：正文里手写的 <button> 不是 .VPButton，
+   上面的按钮规则管不到，这里照 .VPButton.brand 补一份 */
 #ygg-dnd-button {
   display: inline-block;
   padding: 0 10px;
-  border-radius: 6px;
-  background: var(--vp-c-brand-1);
-  color: var(--vp-c-white);
-  font-weight: 600;
+  border: 1px solid var(--vp-button-brand-border);
+  border-radius: var(--gtmc-radius);
+  background: var(--vp-button-brand-bg);
+  box-shadow: var(--gtmc-block-edge);
+  color: var(--vp-button-brand-text);
+  font-weight: 500;
   cursor: grab;
+  transition:
+    background-color var(--gtmc-duration-state) var(--gtmc-ease),
+    box-shadow var(--gtmc-duration-state) var(--gtmc-ease),
+    transform var(--gtmc-duration-state) var(--gtmc-ease);
 }
-#ygg-dnd-button:active { cursor: grabbing; }
+
+@media (hover: hover) {
+  #ygg-dnd-button:hover {
+    background: var(--vp-button-brand-hover-bg);
+  }
+}
+
+#ygg-dnd-button:active {
+  box-shadow: none;
+  transform: translateY(var(--gtmc-pressed-offset));
+  cursor: grabbing;
+}
