@@ -215,3 +215,15 @@
 .VPFooter .copyright {
   color: var(--gtmc-muted);
 }
+
+/* 认证服务器拖拽按钮（docs/server/joining.md） */
+#ygg-dnd-button {
+  display: inline-block;
+  padding: 0 10px;
+  border-radius: 6px;
+  background: var(--vp-c-brand-1);
+  color: var(--vp-c-white);
+  font-weight: 600;
+  cursor: grab;
+}
+#ygg-dnd-button:active { cursor: grabbing; }
