@@ -23,7 +23,8 @@ npm run preview  # 预览构建结果
 │  ├─ .vitepress/
 │  │  └─ config.mts        # 站点配置（导航 / 侧边栏 / 页脚）
 │  ├─ public/              # 静态资源，原样拷贝到站点根目录
-│  │  └─ _headers          # Cloudflare Pages 响应头规则
+│  │  ├─ _headers          # Cloudflare Pages 响应头规则
+│  │  └─ images/           # 页面配图，按 板块/页面 分目录，用 /images/… 引用
 │  ├─ index.md             # 首页
 │  ├─ guide/               # 指南
 │  ├─ server/              # 服务器

@@ -37,6 +37,8 @@ gtmc-wiki
 │  ├─ .vitepress/
 │  │  ├─ config.mts      # 站点配置：导航、侧边栏、页脚
 │  │  └─ theme/          # GTMC 统一风格（配色和论坛、皮肤站一致）
+│  ├─ public/
+│  │  └─ images/         # 页面配图，按 板块/页面 分目录
 │  ├─ index.md           # 首页（home layout）
 │  ├─ guide/             # 指南板块
 │  ├─ server/            # 服务器板块
@@ -53,7 +55,30 @@ gtmc-wiki
   否则只能靠直接输 URL 访问。
 - 提示框用 `::: tip`（绿）、`::: warning`（棕）、`::: danger`（红），别用太多，一页一两个就够。
 - 会过时的东西（某次活动、临时维护）发论坛，不写进 Wiki。
-- 截图放在 `docs/public/`，引用时用绝对路径，例如 `/images/foo.png`。
+- 配图放 `docs/public/images/`，用 `/images/…` 绝对路径引用，规则见下面的「配图」。
+
+## 配图
+
+图片放在 `docs/public/images/`，按「板块 / 页面」分目录，和 Markdown 文件一一对应：
+
+```text
+docs/public/images/
+├─ guide/<页面>/          # 对应 docs/guide/*.md
+├─ server/joining/        # 对应 docs/server/joining.md
+└─ community/<页面>/      # 对应 docs/community/*.md
+```
+
+文件名只用小写字母、数字和短横线，顺序重要时加两位数字前缀。在页面里这样引用：
+
+```markdown
+![注册页：填写校园邮箱](/images/server/joining/01-signup.png)
+```
+
+- 一律用 `/images/` 开头的绝对路径，`../` 相对路径在构建后会 404。
+- 截图存 `png`，单张不超过 500 KB，宽度不超过 1600px。
+- 不要用外链图床，图片跟着仓库走，图床挂了页面就空了。
+
+完整规则（含命名、格式、体积建议）见仓库里的 `docs/public/images/README.md`。
 
 ## 审核标准
 

@@ -16,6 +16,10 @@ export default defineConfig({
   ],
 
   cleanUrls: true,
+
+  // docs/public 下放的是静态资源，里面的 README.md 之类只是说明文件，
+  // 不要当成页面渲染，否则会生成一个 /public/... 的孤儿页面并进入搜索结果
+  srcExclude: ['public/**'],
   lastUpdated: true,
 
   themeConfig: {

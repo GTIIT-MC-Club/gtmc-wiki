@@ -5,13 +5,14 @@
 **你需要准备：** 
 
 1. 一个 `@gtiit.edu.cn` 校园邮箱
-2. 一个支持 **第三方登录** 的启动器。例如 *PCL2(Windows)* 或者 *Axolotl(MacOS)*
+2. 一个支持 **第三方登录** 的启动器。例如 *PCL2(Windows)* 、 *Axolotl(MacOS)* 、*HMCL*
+> 如果目前你已经无法使用@gtiit.edu.cn邮箱（已毕业或者特殊情况），请在QQ群内联系管理人员单独注册。
 
 ## 第一步：注册 GTMC 账号
 
 1. 点击 [auth.gtmc.top/signup](https://auth.gtmc.top/signup) 跳转到注册页
 2. 目前只支持 `@gtiit.edu.cn` 学校邮箱，其他邮箱会被拒绝
-3. 去邮箱获取六位数邮箱验证吗（如果没有，请检查垃圾邮件）
+3. 去邮箱获取六位数邮箱验证码（如果没有，请检查垃圾邮件）
 
 请牢记密码，该账号可同时用于登录 [GTMC 论坛](https://forum.gtmc.top/) 和 [GTMC 皮肤站](https://skin.gtmc.top/)
 
